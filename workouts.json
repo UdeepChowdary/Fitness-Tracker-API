@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e5b8d234-a6f9-4d1a-b0c3-1f7c8a2e5d16",
+    "date": "2025-05-01",
+    "exercise": "Running",
+    "duration": 30,
+    "caloriesBurned": 300,
+    "notes": "Morning jog.",
+    "userId": "testuser1" 
+  },
+  {
+    "id": "f9a1c4b7-e2d0-4f6c-8a5b-3g4h5i6j7k8l",
+    "date": "2025-05-02",
+    "exercise": "Weightlifting",
+    "duration": 60,
+    "caloriesBurned": 450,
+    "notes": "Leg day.",
+    "userId": "testuser2"
+  }
+]
